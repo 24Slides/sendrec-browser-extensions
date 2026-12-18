@@ -207,6 +207,11 @@ h1 .title-slides {
 }
 
 .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  text-decoration: none;
   padding: 8px 20px;
   border: none;
   border-radius: var(--radius-md);
@@ -318,20 +323,3 @@ h1 .title-slides {
   margin-bottom: 10px;
 }
 
-.btn-forgot {
-  display: inline-block;
-  background: var(--color-accent);
-  color: #fff;
-  border: none;
-  padding: 8px 20px;
-  font-size: 13px;
-  text-decoration: none;
-  border-radius: var(--radius-md);
-  font-weight: 600;
-  transition: all 0.15s ease;
-  min-height: 36px;
-}
-
-.btn-forgot:hover {
-  background: var(--color-accent-hover);
-}
